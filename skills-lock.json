@@ -141,10 +141,10 @@
     },
     "run-spec": {
       "source": "JinhaoFang/agent-workflow",
-      "ref": "workflow-v7",
+      "ref": "workflow-v8",
       "sourceType": "github",
       "skillPath": ".claude/skills/run-spec/SKILL.md",
-      "computedHash": "f3a136339188841310c829a8a347f6bb3d31e31cddcdcf18725f0db60451d736"
+      "computedHash": "01a60a4dcedfd42f69a66942656285283f6619e1dd9e25a5aa7f0e597649d7c3"
     },
     "setup-matt-pocock-skills": {
       "source": "mattpocock/skills",
@@ -154,10 +154,10 @@
     },
     "setup-run-spec": {
       "source": "JinhaoFang/agent-workflow",
-      "ref": "workflow-v7",
+      "ref": "workflow-v8",
       "sourceType": "github",
       "skillPath": ".claude/skills/setup-run-spec/SKILL.md",
-      "computedHash": "857bdf1a884b291a31b5f92a2fca4ff5f0f53f8d5e7e456758f526108ac57220"
+      "computedHash": "e88969976d2a496a79db2c8d51eb3bc4c8f6e68b8ea67f2bec0a6385376a7885"
     },
     "sound": {
       "source": "vibe-motion/sound",
@@ -196,6 +196,13 @@
       "sourceType": "github",
       "skillPath": "skills/engineering/triage/SKILL.md",
       "computedHash": "a683e69163e23630f39c05a50fb9d83a3795a6a6fbd317357669e082cd43a158"
+    },
+    "ui-design": {
+      "source": "JinhaoFang/agent-workflow",
+      "ref": "workflow-v8",
+      "sourceType": "github",
+      "skillPath": ".claude/skills/ui-design/SKILL.md",
+      "computedHash": "8d678f43f04b9377104a81401bbd3b812c0f00261ad3073f429b87d9514e225c"
     },
     "video-shotcraft": {
       "source": "Vincentwei1021/video-shotcraft",
