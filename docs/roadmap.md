@@ -20,7 +20,7 @@
 | 时间机制 | 按时间轴锚点定时，不写死全片帧号：有旁白时锚点是句子编号，没有旁白时是镜头起点和画面事件（用户 11-25，spec #147） | `docs/workflow/README.md`「一期视频」 |
 | 包管理、媒体 | pnpm；媒体和渲染结果不进 git | `AGENTS.md` |
 | 远程仓库 | `github.com/JinhaoFang/video-studio`（公开） | — |
-| 开发流程 | 设计负责人是和用户对话的主会话，工程负责人由它按席位派发，用 `run-spec` 执行 spec；用哪个框架和模型写在个人席位配置里，仓库只登记工作类型 `前端`、`动画`；派发层随 `run-spec` 自带，不再需要 DispatchDock；版本 `workflow-v8`（12-31），各版本内容见 `JinhaoFang/agent-workflow` 的 README「版本」 | `AGENTS.md`、`docs/roles/`、`docs/workflow/README.md`、`docs/agents/` |
+| 开发流程 | 设计负责人是和用户对话的主会话，工程负责人由它按席位派发，用 `run-spec` 执行 spec；用哪个框架和模型写在个人席位配置里，仓库只登记工作类型：工单用 `前端`、`动画`，每批合并后走目标场景用 `试跑`；派发层随 `run-spec` 自带，不再需要 DispatchDock；版本 `workflow-v8`（12-31），各版本内容见 `JinhaoFang/agent-workflow` 的 `CHANGELOG.md` | `AGENTS.md`、`docs/roles/`、`docs/workflow/README.md`、`docs/agents/` |
 | 流程的版本 | `workflow-v1`～`workflow-v3.1` 从本仓库发布；之后的版本从 `JinhaoFang/agent-workflow` 发布 | `JinhaoFang/agent-workflow` 的 README |
 | 方法层仓库 | 开发流程带着历史拆到 `JinhaoFang/agent-workflow`（公开）；视频的组件、风格、工具、规则和护栏留在本仓库；本仓库的两个技能从 `workflow-v4` 起换成安装版本，不进 git（用户 10-31） | `docs/workflow/README.md`「方法层仓库」 |
 | 方法层怎么改 | 放方法和思路，不放写死的规范；遇到的问题先记成观察，经过分析和评估再决定加不加、用什么形式；"汇报给人"由用户打分（用户 10-31） | `JinhaoFang/agent-workflow` 的 `AGENTS.md`「怎么改方法层」 |
