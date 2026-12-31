@@ -6,7 +6,8 @@
   "codexSandbox": "danger-full-access",
   "workTypes": {
     "前端": "镜头、样式、预览页这类视觉实现",
-    "动画": "纯代码动画的引擎、设定和镜头绘制"
+    "动画": "纯代码动画的引擎、设定和镜头绘制",
+    "试跑": "以使用者的身份从真实入口走目标场景"
   },
   "staticCheckCommand": ["pnpm", "verify", "--static"],
   "staticOnlyPaths": ["**/*.md", "docs/reports/*.html"],
